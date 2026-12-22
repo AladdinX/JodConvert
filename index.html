@@ -30,9 +30,9 @@
     <br>
     <input type="number" id="jodInput" placeholder="أدخل السعر">
   </label>
+<!-- <p>السعر في مصر: <span id="egp">0</span></p> -->
 
   <div class="result">
-   //<p>السعر في مصر: <span id="egp">0</span></p>
     <p>السعر القديم في سوريا: <span id="syp">0</span></p>
  <p>السعر  الجديد في سوريا: <span id="nySyp">0</span></p>
 
@@ -49,7 +49,7 @@ const nySypSpan = document.getElementById("nySyp");
 
       const egp = jodValue * 80.7;
       const syp = jodValue * 23500;
-      const newSyp = jodValue * 210;
+      const newSyp = jodValue * 235;
       egpSpan.textContent = egp.toFixed(2);
       sypSpan.textContent = syp.toFixed(0);
       nySypSpan.textContent = newSyp.toFixed(0);
