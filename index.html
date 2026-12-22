@@ -40,17 +40,17 @@
 
   <script>
     const jodInput = document.getElementById("jodInput");
-    const egpSpan = document.getElementById("egp");
+    //const egpSpan = document.getElementById("egp");
     const sypSpan = document.getElementById("syp");
 const nySypSpan = document.getElementById("nySyp");
 
     jodInput.addEventListener("input", function () {
       const jodValue = Number(jodInput.value);
 
-      const egp = jodValue * 80.7;
+    //  const egp = jodValue * 80.7;
       const syp = jodValue * 23500;
       const newSyp = jodValue * 235;
-      egpSpan.textContent = egp.toFixed(2);
+   //   egpSpan.textContent = egp.toFixed(2);
       sypSpan.textContent = syp.toFixed(0);
       nySypSpan.textContent = newSyp.toFixed(0);
     });
